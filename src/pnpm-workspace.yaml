@@ -1,0 +1,4 @@
+allowBuilds:
+  # postinstall scripts only print banners; not needed for build
+  core-js: false
+  core-js-pure: false
